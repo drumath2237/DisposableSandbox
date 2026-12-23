@@ -1,5 +1,7 @@
 # Union Type based Disposable Design Sandbox
 
+[![dotnet](https://github.com/drumath2237/DisposableSandbox/actions/workflows/dotnet.yaml/badge.svg)](https://github.com/drumath2237/DisposableSandbox/actions/workflows/dotnet.yaml)
+
 ## About
 
 Toy implementation of a Disposable type that can check strictly wheather it has already disposed when it is used.
